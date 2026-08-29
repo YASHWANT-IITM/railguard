@@ -1,0 +1,10 @@
+{
+  "name": "railguard",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --dir frontend dev",
+    "build": "pnpm --dir frontend build",
+    "preview": "pnpm --dir frontend preview",
+    "lint": "pnpm --dir frontend lint"
+  }
+}

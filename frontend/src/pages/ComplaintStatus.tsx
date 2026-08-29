@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
 import {
@@ -8,12 +7,11 @@ import {
   AlertTriangle,
   FileText,
   Calendar,
-  MessageSquare,
   User,
-  Phone,
   RefreshCw,
   X,
   Download,
+  Train as TrainIcon,
 } from "lucide-react";
 
 /**
@@ -234,7 +232,6 @@ function ComplaintStatus() {
 
               <div className="relative pl-6">
                 {complaint.timeline.map((item, index) => {
-                  const Status = getStatusIcon(item.status);
                   return (
                     <div key={index} className="relative mb-4">
                       <div className="absolute -left-6 top-1">

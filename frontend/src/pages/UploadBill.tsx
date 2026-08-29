@@ -4,8 +4,7 @@ import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
 import {
   Receipt,
-  Upload as UploadIcon,
-  Camera,
+  ArrowLeft,
 } from "lucide-react";
 
 /**
@@ -21,16 +20,6 @@ function UploadBill() {
   const [billPhoto, setBillPhoto] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string>("");
   const [isAnalyzing, setIsAnalyzing] = useState(false);
-
-  // Simulated analysis result
-  const analysisResult = {
-    total: 280,
-    items: [
-      { name: "Veg Thali", charged: 150, official: 120, overcharge: 30 },
-      { name: "Chole Bhature", charged: 40, official: 75, undercharge: 35 },
-    ],
-    summary: "⚠️ ₹30 overcharge detected on Veg Thali"
-  };
 
   const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -154,11 +143,21 @@ function UploadBill() {
           {/* Action Buttons */}
           <div className="mt-8 flex justify-end gap-3">
             <button
+              type="button"
               onClick={handleSkip}
               className="rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-50 transition-colors"
             >
               Skip - Do Manually
             </button>
+            <motion.button
+              type="button"
+              onClick={handleAnalyze}
+              disabled={isAnalyzing || !billPhoto}
+              className="rounded-xl bg-[#113f67] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#0d3150] shadow-xs transition-colors disabled:opacity-50"
+              whileTap={{ scale: 0.97 }}
+            >
+              {isAnalyzing ? "Analyzing..." : "Analyze Bill"}
+            </motion.button>
           </div>
         </div>
       </section>

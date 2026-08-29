@@ -3,17 +3,11 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
 import {
-  FileText,
   Send,
   Train as TrainIcon,
-  MapPin,
   Receipt,
   AlertTriangle,
-  CheckCircle2,
-  IndianRupee,
-  Calendar,
   User,
-  Phone,
   Camera,
   Upload,
 } from "lucide-react";
