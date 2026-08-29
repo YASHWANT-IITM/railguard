@@ -239,7 +239,7 @@ MIT License - feel free to use this project for learning or building upon it.
 
 ## 👨‍💻 Built By
 
-Created during [Hackathon Name] 2026 with ❤️ for Indian railway passengers.
+Created during Build what moves India 2026 with for Indian railway passengers.
 
 **Note**: This is a prototype/demo project. For actual food orders on trains, please use the official IRCTC e-catering services.
 
